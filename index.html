@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="text">
+        <h1>Generate a <br /><span> Random Password</span></h1>
+      </div>
+      <div class="inputBox">
+        <input
+          type="text"
+          id="inp"
+          placeholder="Password"
+          readonly
+          autocomplete="off"
+        />
+        <img src="copy.jpg" alt="" onclick="copy()"/>
+      </div>
+      <div class="btnn">
+        <button id="btn" onclick="createPass()">
+           Generate Password
+        </button>
+      </div>
+    </div>
+  </body>
+</html>
